@@ -38,3 +38,6 @@ Press button to make it spin and give you a random item from uncommon to legenda
 
 ![image](https://github.com/Izenichiro/levelrealms.github.io/assets/99971535/f7fc4e01-2e52-4740-986b-e8a5b855ebaa)
 
+# Payment modal
+
+![image](https://github.com/Izenichiro/levelrealms.github.io/assets/99971535/ecce4431-ee02-4fcd-911d-f1230fe5f090)
